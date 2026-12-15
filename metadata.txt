@@ -1,0 +1,20 @@
+[general]
+name=Clima-o-rama
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Climates of the world: click any point on the map and get its climograph, dry months and Köppen-Geiger type, explained step by step, from NASA POWER data.
+about=Click a point on the map (or type its coordinates) and Clima-o-rama downloads monthly temperature and precipitation from NASA POWER (no key needed), draws the climograph (bars and line with the Gaussen P = 2T scale, or Walter-Lieth), marks the dry months and classifies the climate with Köppen-Geiger (Peel et al., 2007), explaining every step. It includes an example place for each of the 30 climate types of the world. It also compares two places with the same scale, warns about borderline classes, draws the NASA POWER grid cell on the map, reads the elevation of the place from the Copernicus DEM, optionally corrects temperature for it, and exports PNG, SVG, a PDF sheet, an Excel workbook with the climograph inside, CSV, GeoPackage and a point layer. The data are a reanalysis with cells of 0.5 x 0.625 degrees, not a weather station. Interface in Spanish and English. No extra Python dependencies.
+version=0.5.0
+author=Daniel Ibarra-Marinas, Alejandro Fenollar-Rueda, Alejandra Alemán-Báez
+email=adaniel.ibarra@gmail.com
+tags=climate,climograph,climograma,koppen,koppen-geiger,world climates,nasa power,walter-lieth,gaussen,teaching,agroclimatology
+category=Web
+experimental=False
+hasProcessingProvider=no
+deprecated=False
+icon=icon.png
+homepage=https://github.com/adanielibarra/clima_o_rama
+repository=https://github.com/adanielibarra/clima_o_rama
+tracker=https://github.com/adanielibarra/clima_o_rama/issues
+changelog=0.5.0: places are named after the nearest town (GeoNames, CC BY 4.0), without internet. 0.4.0: Excel workbook with the climograph inside; dimetrodon effect (off by default). 0.3.0: climograph, dry months and Köppen-Geiger type of any place in the world, explained step by step; one example place per climate type; automatic elevation (Copernicus DEM) and a warning when the place is far from the mean elevation of the cell. 0.1.0: first version.

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Clima-o-rama: a QGIS plugin for climographs and Köppen climates of the world"
+type: software
+version: 0.5.0
+license: GPL-2.0-or-later
+date-released: 2026-12-15
+repository-code: "https://github.com/adanielibarra/clima_o_rama"
+keywords:
+  - QGIS
+  - climograph
+  - Köppen-Geiger
+  - Walter-Lieth
+  - NASA POWER
+  - climatology
+  - teaching
+authors:
+  - family-names: Ibarra-Marinas
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0003-3683-4456"
+  - family-names: Fenollar-Rueda
+    given-names: Alejandro
+    orcid: "https://orcid.org/0009-0005-4229-8778"
+  - family-names: Alemán-Báez
+    given-names: Alejandra
+    orcid: "https://orcid.org/0009-0002-3710-1887"
